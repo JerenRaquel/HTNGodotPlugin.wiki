@@ -7,6 +7,6 @@ The plugin can be seen as two parts:
 
 For more information on how to get started with using this plugin, please refer to these wiki pages setup with this repository. 
 - [Installation](https://github.com/JerenRaquel/HTNGodotPlugin/wiki/Installation)
-- [Getting Started]()
+- [Getting Started](https://github.com/JerenRaquel/HTNGodotPlugin/wiki/Getting-Started)
 
 Thank you for taking some time to look at or use this plugin!
